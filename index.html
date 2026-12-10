@@ -58,10 +58,24 @@
 @media(max-width:560px){.skills-grid{grid-template-columns:1fr;gap:18px}.skill-group h3{font-size:15.5px}.skill-tags li{font-size:12.5px}.skills-heading{margin-bottom:17px}}
 @media print{.skill-group{break-inside:avoid}.skill-tags li{background:white;border-color:#ddd;color:#333}}
 
+
+/* Featured open-source research software. */
+.software-card{border:1px solid var(--line);border-radius:9px;padding:19px 21px 18px}
+.software-head{display:flex;align-items:center;gap:13px;margin-bottom:11px}
+.software-icon{flex:0 0 58px;width:58px;height:52px;display:grid;place-items:center;overflow:hidden}.software-icon img{display:block;width:100%;height:100%;object-fit:contain}
+.software-name{font-size:20px;font-weight:700;letter-spacing:-.4px;line-height:1.3;margin:0}
+.software-subtitle{color:var(--muted);font-size:13.5px;line-height:1.45;margin-top:3px}
+.software-card p{font-size:15px;line-height:1.7;margin:0 0 11px}
+.software-honors{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13.5px;color:#66522c;margin:10px 0 12px}
+.software-links{display:flex;align-items:center;flex-wrap:wrap;gap:8px 17px;font-size:14px}
+.software-links a{font-weight:550;white-space:nowrap}
+@media(max-width:560px){.software-card{padding:16px}.software-card p{font-size:14px}.software-head{gap:10px}.software-honors{font-size:12.5px}.software-links{font-size:13px;gap:7px 14px}}
+
+@media(max-width:640px){.top .nav{justify-content:flex-end;gap:7px 11px}.top .brand{flex-shrink:0}}
 </style>
 </head>
 <body id="top">
-<header class="top"><div class="wrap"><a class="brand" href="#top" aria-label="Can Wang home">Can Wang</a><nav class="nav" aria-label="Main navigation"><a href="#research">Research</a><a href="#skills">Skills</a><a href="#publications">Publications</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="#top" aria-label="Can Wang home">Can Wang</a><nav class="nav" aria-label="Main navigation"><a href="#research">Research</a><a href="#skills">Skills</a><a href="#software">Software</a><a href="#publications">Publications</a></nav></div></header>
 <main class="wrap">
 <div class="about-layout">
 <div class="hero">
@@ -96,6 +110,14 @@
 <article class="skill-group skill-code"><h3><span class="skill-icon" aria-hidden="true">💻</span>Programming</h3><ul class="skill-tags"><li>Python</li><li>R</li><li>Java</li><li>MATLAB</li><li>SQL</li><li>Git</li><li>Linux / HPC</li></ul></article>
 <article class="skill-group skill-research"><h3><span class="skill-icon" aria-hidden="true">🧪</span>Research Skills</h3><ul class="skill-tags"><li>Experimental Design</li><li>Benchmarking</li><li>Ablation Studies</li><li>Wet-lab Basics</li></ul></article>
 </div>
+</section>
+<section id="software"><h2>Open-source Software</h2>
+<article class="software-card">
+<div class="software-head"><div class="software-icon"><img src="ampilot-avatar.svg" alt="AMPilot logo" width="525" height="458"></div><div><h3 class="software-name">AMPilot</h3><div class="software-subtitle">AI-assisted antimicrobial peptide design · Team Lead · Apache-2.0</div></div></div>
+<p>I led the development of AMPilot, an open-source AI research workbench that connects literature retrieval, peptide design, candidate evaluation, and experimental planning. Our goal is to make AI-assisted biomolecular discovery more accessible to researchers.</p>
+<div class="software-honors"><span>🏆 iGEM 2026 Gold Medal</span><span>⭐ Best Software &amp; AI Project Nomination</span></div>
+<div class="software-links"><a href="https://ampilotlab.com/">[Live Demo]</a><a href="https://gitlab.igem.org/2026/software/xjtlu-software/ampilot">[Source Code]</a></div>
+</article>
 </section>
 <section id="publications"><h2>Publications</h2>
 <div class="subhead">Journal &amp; conference papers</div>
